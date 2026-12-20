@@ -17,7 +17,7 @@ This research compares conventional convolutional, hybrid recurrent-convolutiona
 | Pneumonia | [IJAIT_Pneumonia_Nine_Models.ipynb](notebooks/IJAIT_Pneumonia_Nine_Models.ipynb) | [Chest X-Ray Images (Pneumonia)](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia) |
 | Diabetic retinopathy | [IJAIT_Retinopathy_Nine_Models.ipynb](notebooks/IJAIT_Retinopathy_Nine_Models.ipynb) | [Diabetic Retinopathy 2015 Data Colored Resized](https://www.kaggle.com/datasets/sovitrath/diabetic-retinopathy-2015-data-colored-resized) |
 
-Obtain the datasets directly from Kaggle under their applicable terms. Images, image-level predictions, and model weights are not distributed in this repository.
+The datasets are available through the links above.
 
 ## Architectures
 
@@ -58,9 +58,7 @@ Pneumonia uses the source test split and a stratified, filename-grouped developm
 - Computational efficiency: parameters, estimated affine-operation FLOPs, elapsed fit time and synchronized batch-one inference latency.
 - Grouped bootstrap 95% confidence intervals, conditional on the trained models and held-out sample. A single training seed does not characterize training-run variability.
 
-The default configurations train 1,800 model-epochs per dataset. For session limits, use `MODELS_TO_RUN` and preserve the full working results directory as a private input for subsequent sessions, specifying `RESTORE_DIR`. The pneumonia notebook restores completed models; an interrupted model must restart. The retinopathy notebook saves full model and optimizer state every 25 completed epochs; use `MAX_CHUNKS_PER_MODEL` to bound work in a session. Keep the experiment protocol, dataset, software versions, and seeds unchanged when restoring. Training is not guaranteed to be bitwise deterministic across sessions or hardware.
-
-The environment uses Python, TensorFlow/Keras, NumPy, pandas, scikit-learn and Matplotlib. The notebooks log runtime versions and device information and bind restored results to the saved protocol and split fingerprint. Use Kaggle's compatible TensorFlow GPU environment.
+The implementation uses Python, TensorFlow/Keras, NumPy, pandas, scikit-learn and Matplotlib.
 
 ## Citation
 

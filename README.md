@@ -58,15 +58,6 @@ Pneumonia uses the source test split and a stratified, filename-grouped developm
 - Computational efficiency: parameters, estimated affine-operation FLOPs, elapsed fit time and synchronized batch-one inference latency.
 - Grouped bootstrap 95% confidence intervals, conditional on the trained models and held-out sample. A single training seed does not characterize training-run variability.
 
-## Running on Kaggle
-
-1. Download the corresponding notebook and import it into a new Kaggle notebook.
-2. Add the exact dataset linked above as an input.
-3. Enable a GPU accelerator.
-4. Keep `SMOKE_TEST_ONLY = False` to train; use `True` to perform the initial checks without training. Model forward-pass checks are performed in either mode.
-5. Select **Save Version → Save & Run All**.
-6. Download the generated results archive from the notebook output once all nine models and held-out evaluation complete.
-
 The default configurations train 1,800 model-epochs per dataset. For session limits, use `MODELS_TO_RUN` and preserve the full working results directory as a private input for subsequent sessions, specifying `RESTORE_DIR`. The pneumonia notebook restores completed models; an interrupted model must restart. The retinopathy notebook saves full model and optimizer state every 25 completed epochs; use `MAX_CHUNKS_PER_MODEL` to bound work in a session. Keep the experiment protocol, dataset, software versions, and seeds unchanged when restoring. Training is not guaranteed to be bitwise deterministic across sessions or hardware.
 
 The environment uses Python, TensorFlow/Keras, NumPy, pandas, scikit-learn and Matplotlib. The notebooks log runtime versions and device information and bind restored results to the saved protocol and split fingerprint. Use Kaggle's compatible TensorFlow GPU environment.

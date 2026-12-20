@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.h5
+*.keras
+*.ckpt
+*.zip
+pneumonia_nine_model_results*/
+retinopathy_nine_model_results*/
+data/

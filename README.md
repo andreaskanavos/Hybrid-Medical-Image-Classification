@@ -62,10 +62,6 @@ The default configurations train 1,800 model-epochs per dataset. For session lim
 
 The environment uses Python, TensorFlow/Keras, NumPy, pandas, scikit-learn and Matplotlib. The notebooks log runtime versions and device information and bind restored results to the saved protocol and split fingerprint. Use Kaggle's compatible TensorFlow GPU environment.
 
-## Output
-
-Each notebook exports the split manifest, experiment protocol, model training histories, validation summaries, held-out test metrics, per-class results, computational efficiency, bootstrap intervals, and publication-quality PDF/PNG figures. The final archive excludes model weights; retain the full working directory privately for continuation. Do not redistribute raw data or image-level predictions without checking dataset terms.
-
 ## Citation
 
 Please cite this repository and the associated manuscript using its final bibliographic details when available.
